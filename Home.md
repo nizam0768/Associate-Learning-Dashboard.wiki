@@ -17,9 +17,14 @@ Step 4: Fill out the form to submit today's learning.
 
 <img width="910" alt="image" src="https://github.com/nizam0768/Associate-Learning-Dashboard/assets/52019648/1b42f39a-8e7f-44e7-922e-407bbd92956e">
 
-Step 5: Filter the data based on the domain, Id, from the start date to the end date. In addition get the count of total hours spend in learning will be displayed in the horizontal bar.
+Step 5: Filter the data based on the domain, Id, from the start date to the end date. In addition get the count of total hours spent in learning will be displayed in the horizontal bar.
 
 <img width="918" alt="image" src="https://github.com/nizam0768/Associate-Learning-Dashboard/assets/52019648/e689773f-018e-4510-b233-8b94e2b94c7c">
+
+Now, Comes the Role Creation. So, that you can have access to the role-based authentication features in your application.
+
+<img width="919" alt="image" src="https://github.com/nizam0768/Associate-Learning-Dashboard/assets/52019648/5dea876a-74f1-438c-8a03-56668620f8ea">
+
 
 
 
